@@ -1,0 +1,13 @@
+--- a/node_modules/react-native-enriched-html/ios/EnrichedTextInputView.mm
++++ b/node_modules/react-native-enriched-html/ios/EnrichedTextInputView.mm
+@@ -85,6 +85,10 @@
+   return NO;
+ }
+ 
++- (NSObject *)accessibilityElement {
++  return textView ?: self;
++}
++
+ // MARK: - EnrichedViewHost protocol
+ 
+ - (UITextView *)textView {

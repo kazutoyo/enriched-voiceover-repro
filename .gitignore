@@ -1,0 +1,8 @@
+node_modules/
+ios/
+android/
+.expo/
+build/
+*.tgz
+*.log
+.DS_Store
